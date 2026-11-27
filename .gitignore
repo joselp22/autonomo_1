@@ -1,0 +1,14 @@
+# Variables de entorno (nunca subir credenciales)
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Pruebas y cobertura
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
